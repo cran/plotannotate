@@ -1,0 +1,11 @@
+8eb69a850a1f5bd24dd29a2d94e93211 *DESCRIPTION
+c941f04a0e9ea4ea223d099495892096 *NAMESPACE
+f7cf24a70b0ddd27d2e3000fdd6e394e *NEWS.md
+454d758ad41909a1c67ddb153e3b29f7 *R/annotate.r
+8796bde27052eb92b1e120c7f8f62c20 *R/blank.r
+1a594baad520f6a975e8ccb8cdbb8432 *R/helper_funs.r
+5c5508f067e0a23de013e9ad9b5f5aff *README.md
+9369e7819c01ed305315938b38a39b45 *man/annotate.Rd
+0072d76a9bbcd49f6c0061112004c1f6 *man/blank.Rd
+ab73c3fd70d7dd9d2725319da730d021 *man/macros/plotannotate.Rd
+2c9541bb0b8ee1f46abf2dfbab0711e4 *man/plotannotate-package.Rd
